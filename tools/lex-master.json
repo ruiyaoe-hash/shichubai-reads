@@ -1,5 +1,41 @@
 [
   {
+    "num": 9,
+    "title": "Institutions, Technology and Prosperity",
+    "enTitle": "Institutions, Technology and Prosperity",
+    "figure": "达龙·阿西莫格鲁",
+    "date": "2026-12-16",
+    "updated": "2026-12-16",
+    "slug": "009-daron-acemoglu",
+    "sourceLabel": "诺贝尔奖 · Nobel Prize lecture",
+    "sourceUrl": "https://www.youtube.com/watch?v=RmVL30sS2yU",
+    "rightsHolder": "Nobel Prize Outreach / Nobel Prize，以及讲者达龙·阿西莫格鲁",
+    "rightsNotice": "原演讲由达龙·阿西莫格鲁于 2024-12-08 在斯德哥尔摩大学大礼堂（Aula Magna）发表，诺贝尔奖官方 YouTube 频道于 2025-02-07 公开发布，时长约 36 分 22 秒。本站未取得复制、改编或传播授权，只提供指向官方页面的普通外链，不保存、不转存、不嵌入音视频文件。本文为初白de小岛通读演讲后写成的中文整理与评述，不是官方文稿、不是逐字稿，也未经讲者或发布方审阅；原话与完整语境以官方录像为准。",
+    "officialLinks": [
+      {
+        "label": "YouTube · 诺贝尔奖官方频道",
+        "url": "https://www.youtube.com/watch?v=RmVL30sS2yU",
+        "kind": "primary",
+        "note": "Nobel Prize 官方频道上传，标题为 Prize lecture: Daron Acemoglu, prize in economic sciences 2024，时长 36:22，上传日 2025-02-07。本站不托管音视频。"
+      },
+      {
+        "label": "NobelPrize.org 演讲页",
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/acemoglu/lecture/",
+        "kind": "official",
+        "note": "官方演讲页，嵌入同一 YouTube 视频；演讲题 Institutions, Technology and Prosperity。"
+      },
+      {
+        "label": "官方 PDF 文稿",
+        "url": "https://www.nobelprize.org/uploads/2025/01/acemoglu-lecture.pdf",
+        "kind": "official",
+        "note": "Nobel Prize 发布的演讲 PDF（幻灯提纲性质），可用于核对专名与结构。"
+      }
+    ],
+    "ytId": null,
+    "cover": "/covers/009-daron-acemoglu.svg",
+    "reports": []
+  },
+  {
     "num": 8,
     "title": "Accelerating scientific discovery with AI",
     "enTitle": "Accelerating scientific discovery with AI",
