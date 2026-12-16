@@ -161,6 +161,21 @@
 | 封面 | 本站版式，日读 / 夜读各一张；人物署名「乔尔·莫基尔、菲利普·阿吉翁、彼得·豪伊特」；`NO. 010`。第拾期封面采用铅笔素描 |
 | 本站收录日 | 2026-12-16 |
 
+### 第 011 期核查（2026-12-16）
+
+| 项目 | 核查结果 |
+|---|---|
+| 内容 | LSE 活动 Voter education: the challenge of the century，讲者阿马蒂亚·森，讲题 Democracy—Why, and Why Not?。中文题「民主不止投票，还要公开讲理」 |
+| 发布方 / 权利人 | London School of Economics and Political Science（LSE），以及讲者阿马蒂亚·森；同场还有埃里克·马斯金、理查德·布拉德利、鲁道夫·法拉，主持拉里·克雷默 |
+| 官方发布渠道 | LSE Player · 活动页（primary）<https://www.lse.ac.uk/lse-player/voter-education-the-challenge-of-the-century>；LSE · 官方 MP3 <https://richmedia.lse.ac.uk/publiclecturesandevents/20241004_1830_voterEducationTheChallengeOfTheCentury.mp3>；YouTube · LSE 官方频道 <https://www.youtube.com/watch?v=px0eva_VKNo> |
+| 上线时间 / 时长 | 原活动由伦敦政治经济学院于 2024-10-04 举办。整场官方 MP3 约 57 分 8 秒。LSE 官方 YouTube 录像标题 Voter education: the challenge of the century \| LSE Event，时长约 58 分 19 秒，上传日 2024-10-14 |
+| 核查依据 | 目录条目已有的官方说明。活动页写明 Sen talk: Democracy—Why, and Why Not?；Friday 4 October 2024；57 minutes 8 seconds。官方 MP3 为 audio/mpeg，约 52.34MB，与活动页 Download File 一致；本站不保存该文件。官方录像为 LSE 官方频道，时长 58:19，上传日 2024-10-14。站内不嵌入（`ytId` 为 null），以免页面用 YouTube 缩略图替换定制封面。权利说明：本站未取得复制、改编或传播授权，只提供指向官方页面与官方音视频的普通外链 |
+| 权利人明示 | 本站未取得复制、改编或传播授权 |
+| 正文形态 | 初白de小岛通读森这一段后写成的中文整理与评述，不是官方文稿，不是逐字稿，也未经讲者或发布方审阅。原话与完整语境以官方录音／录像为准 |
+| 英文题 | `Democracy—Why, and Why Not?`。与官方页所记森这一段的讲题一致 |
+| 封面 | 本站版式，日读 / 夜读各一张；人物署名「阿马蒂亚·森」；`NO. 011`。第拾壹期封面采用铅笔素描。没有用现场录像帧：森是线上接入，这一段几乎一直低头看稿。改用诺贝尔奖官网发布的肖像 <https://www.nobelprize.org/images/sen-13506-portrait-medium.jpg>。肖像本身在头顶和右侧镜框边缘有裁切，封面上仍看得到头顶被原图裁掉的边 |
+| 本站收录日 | 2026-12-16 |
+
 ---
 
 ## 二、行为边界：什么可以做，什么不可以
@@ -184,7 +199,7 @@
 
 ---
 
-## 三、已采用的外链清单（GET 200；抖音视频页 2026-11-07 核验，其余 2026-11-04 核验；2026-11-08 复核形态表述；2026-11-18 增补第肆期官方入口；2026-11-25 打开确认第伍期四条官方外链可达；2026-12-15 打开确认第陆期两条官方外链 HTTP 200；2026-12-16 按目录条目列入第柒期三条官方入口；2026-12-16 按目录条目列入第捌期三条官方入口；2026-12-16 按目录条目列入第玖期三条官方入口；2026-12-16 按目录条目列入第拾期七条官方入口）
+## 三、已采用的外链清单（GET 200；抖音视频页 2026-11-07 核验，其余 2026-11-04 核验；2026-11-08 复核形态表述；2026-11-18 增补第肆期官方入口；2026-11-25 打开确认第伍期四条官方外链可达；2026-12-15 打开确认第陆期两条官方外链 HTTP 200；2026-12-16 按目录条目列入第柒期三条官方入口；2026-12-16 按目录条目列入第捌期三条官方入口；2026-12-16 按目录条目列入第玖期三条官方入口；2026-12-16 按目录条目列入第拾期七条官方入口；2026-12-16 按目录条目列入第拾壹期三条官方入口）
 
 | # | 用途 | 页面 | 合规理由 |
 |---|---|---|---|
@@ -217,6 +232,9 @@
 | 27 | `official` · 第拾期 Mokyr 演讲页 | [NobelPrize.org · Mokyr 演讲页](https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/lecture/) | 官方演讲页；幻灯 PDF https://www.nobelprize.org/uploads/2026/04/mokyr-lecture-slides.pdf |
 | 28 | `official` · 第拾期 Aghion 演讲页 | [NobelPrize.org · Aghion 演讲页](https://www.nobelprize.org/prizes/economic-sciences/2025/aghion/lecture/) | 官方演讲页；幻灯 PDF https://www.nobelprize.org/uploads/2025/12/lecture-aghion.pdf |
 | 29 | `official` · 第拾期 Howitt 演讲页 | [NobelPrize.org · Howitt 演讲页](https://www.nobelprize.org/prizes/economic-sciences/2025/howitt/lecture/) | 官方演讲页；截至 2026-12-16 未见可核验 lecture PDF。 |
+| 30 | `primary` · 第拾壹期官方入口 | [LSE Player · 活动页（主挂载）](https://www.lse.ac.uk/lse-player/voter-education-the-challenge-of-the-century) | 官方活动页；写明 Sen talk: Democracy—Why, and Why Not?；Friday 4 October 2024；57 minutes 8 seconds。本站不托管音视频。站内不嵌入（`ytId` 为 null） |
+| 31 | `official` · 第拾壹期官方音频 | [LSE · 官方 MP3](https://richmedia.lse.ac.uk/publiclecturesandevents/20241004_1830_voterEducationTheChallengeOfTheCentury.mp3) | LSE 自行发布的下载地址，audio/mpeg，约 52.34MB，与活动页 Download File 一致。本站不保存、不转存该文件 |
+| 32 | `official` · 第拾壹期官方录像 | [YouTube · LSE 官方频道](https://www.youtube.com/watch?v=px0eva_VKNo) | LSE 官方频道，标题 Voter education: the challenge of the century \| LSE Event，时长 58:19，上传日 2024-10-14。本站不托管音视频。站内不嵌入（`ytId` 为 null） |
 
 ### 2026-11-07 入口修正
 
@@ -254,9 +272,9 @@
 ## 五、内容准入规则（每新增一期必须逐条完成）
 
 1. **查明权利人**：记录 `rightsHolder`、官方发布渠道、上线日期与权利人公开的授权表述（`rightsNotice`）。依据不足就先不发。
-2. **只填官方外链**：`officialLinks` 每一项必须是 `https://` 且指向权利人自行发布的页面。第三方转载、搬运视频、文件直链一律不填；核不到就留空，页面会显示「暂无核实过的来源」。
-3. **不碰媒体文件**：仓库、Pages、Release、RSS 都不得出现音频/视频文件或文件直链。`.gitignore` 与 `assert_site()` 双重拦截。
-4. **封面**：沿用十期成套的「右侧主人物图 + 左侧标题 + 右上 `NO. 00X` 小编号」版式，整张暖纸底、四边柔和渐隐，日读 / 夜读各一张；素材使用与授权由站点所有者决定并负责，见 §五之二。第肆期主图沿用第贰期那张由站点所有者提供的 Lauren 常用卡通头像，不另绘 Roman 肖像。第陆期封面现为铅笔素描。第柒期封面也是铅笔素描。第捌期封面也是铅笔素描。第玖期封面也是铅笔素描。第拾期封面也是铅笔素描。
+2. **只填官方外链**：`officialLinks` 每一项必须是 `https://` 且指向权利人自行发布的页面，或权利人自己的下载地址。第三方转载、搬运视频一律不填。本站不保存音视频文件；第拾壹期的 LSE 官方 MP3 只作为这种外链。核不到就留空，页面会显示「暂无核实过的来源」。
+3. **不碰媒体文件**：仓库、Pages、Release、RSS 都不得保存音频/视频文件。`.gitignore` 与 `assert_site()` 拦截托管文件、`<audio>`、RSS enclosure 与 Release 附件。权利人自行发布的 `https://` 下载地址可以外链，本站不保存该文件；地址和与之相同的文件名以外出现 `.mp3`，构建失败。
+4. **封面**：沿用十一期成套的「右侧主人物图 + 左侧标题 + 右上 `NO. 00X` 小编号」版式，整张暖纸底、四边柔和渐隐，日读 / 夜读各一张；素材使用与授权由站点所有者决定并负责，见 §五之二。第肆期主图沿用第贰期那张由站点所有者提供的 Lauren 常用卡通头像，不另绘 Roman 肖像。第陆期封面现为铅笔素描。第柒期封面也是铅笔素描。第捌期封面也是铅笔素描。第玖期封面也是铅笔素描。第拾期封面也是铅笔素描。第拾壹期封面也是铅笔素描。
 5. **正文形态如实记录**：`kind` 只决定展示口径，逐篇审核仍以本文为准。`reading` 以中文整理与评述为限，明确写出「不是官方文稿、不是逐字稿」，不把转述补写成当事人原话。评论体以介绍、评述、结构梳理为主，直接引语限于必要范围并逐处标源；若某期采用**整理译文**形态（见 §五之一）或**岛主原创作品**形态（见 §五之三），须同步更新本文、README 与站内说明，写明形态差异、授权状态与归属。
 6. **报道只作佐证**：`reports` 用于核对人名、时间、数字，不作为原片替代入口。
 7. **跑构建与 CI**：`python3 tools/build.py` 后确认 `checks: ok`（含发布白名单、未登记期数外露与本地路径扫描）；PR 上 `ci.yml` 会在两种路径模式下复验，并运行 `tools/safety_test.py`。新增一类公开文件须先改 `tools/allowed_outputs.txt`。
@@ -368,6 +386,7 @@
 | 第肆期整理译文的还原度与授权、以及转载版与官方档的差异 | 覆盖转载版可见部分、未取得授权，已在本文与站内如实标注；官方片头未进入原稿 | 权利人提出异议即整页下架；不得把转载帖或另一场 AIE 演讲当作官方入口 |
 | 第伍期正文其余引语为作者转述，未逐条对官方字幕 | 尾声与第 5 条已对照官方字幕修订并在文末记录 | 权利人或读者指出即补出处或改为转述体 |
 | 第陆期正文是口语评述，直接引语不是逐字稿 | 引语标了时间戳，便于对照 CNBC 官方视频；未做成逐条字幕校对 | 权利人或读者指出即补出处或改为转述体 |
+| 第拾壹期官方 MP3 是权利人文件地址 | 页面外链指向 LSE 自行发布的 MP3，仓库与 Pages 不保存该文件；`ytId` 为 null，封面不用 YouTube 缩略图 | 若该地址撤下，改为只留活动页与官方录像页 |
 
 ---
 
@@ -384,3 +403,4 @@
 - 第捌期正文是中文整理与评述，不是逐字稿，归作者时初白；被引用的演讲内容归 Nobel Prize Outreach / Nobel Prize 与原权利人。
 - 第玖期正文是中文整理与评述，不是逐字稿，归作者时初白；被引用的演讲内容归 Nobel Prize Outreach / Nobel Prize 与原权利人。
 - 第拾期正文是中文整理与评述，不是逐字稿，归作者时初白；被引用的演讲内容归 Nobel Prize Outreach / Nobel Prize 与原权利人。
+- 第拾壹期正文是中文整理与评述，不是逐字稿，归作者时初白；被引用的讲话内容归 London School of Economics and Political Science（LSE）与原权利人。

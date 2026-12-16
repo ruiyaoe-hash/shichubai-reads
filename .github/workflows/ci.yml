@@ -56,12 +56,28 @@ jobs:
           PY
       - name: No hosted media in the output
         run: |
-          if grep -rInE '<audio|releases/download/audio-|\.mp3|<enclosure' site \
-               --include='*.html' --include='*.xml' --include='*.js' --include='*.txt'; then
-            echo "::error::site output contains hosted interview media"
-            exit 1
-          fi
-          echo "no hosted media"
+          python3 - <<'PY'
+          import pathlib
+          import sys
+          sys.path.insert(0, 'tools')
+          import build
+          root = pathlib.Path('site')
+          exts = {'.html', '.xml', '.js', '.txt'}
+          bad = []
+          for path in root.rglob('*'):
+              if path.is_file() and path.suffix.lower() == '.mp3':
+                  bad.append(f'{path}: mp3 file')
+              if not path.is_file() or path.suffix not in exts:
+                  continue
+              hit = build.hosted_media_violation(path.read_text(encoding='utf-8', errors='ignore'))
+              if hit:
+                  bad.append(f'{path}: {hit}')
+          if bad:
+              print('::error::site output contains hosted interview media')
+              print('\n'.join(bad))
+              raise SystemExit(1)
+          print('no hosted media')
+          PY
       - name: Share images are raster
         run: |
           if grep -rInE '<meta (property|name)="(og|twitter):image" content="[^"]*\.svg"' site --include='*.html'; then
