@@ -131,6 +131,21 @@
 | 封面 | 本站版式，日读 / 夜读各一张；人物署名「德米斯·哈萨比斯」；`NO. 008`。第捌期封面采用铅笔素描 |
 | 本站收录日 | 2026-12-16 |
 
+### 第 009 期核查（2026-12-16）
+
+| 项目 | 核查结果 |
+|---|---|
+| 内容 | 诺贝尔奖 Nobel Prize lecture，讲者达龙·阿西莫格鲁。中文题「制度定穷富，技术听谁做主」 |
+| 发布方 / 权利人 | Nobel Prize Outreach / Nobel Prize，以及讲者达龙·阿西莫格鲁 |
+| 官方发布渠道 | YouTube · 诺贝尔奖官方频道（primary）<https://www.youtube.com/watch?v=RmVL30sS2yU>；NobelPrize.org 演讲页 <https://www.nobelprize.org/prizes/economic-sciences/2024/acemoglu/lecture/>；官方 PDF 文稿 <https://www.nobelprize.org/uploads/2025/01/acemoglu-lecture.pdf> |
+| 上线时间 / 时长 | 原演讲由达龙·阿西莫格鲁于 2024-12-08 在斯德哥尔摩大学大礼堂（Aula Magna）发表，诺贝尔奖官方 YouTube 频道于 2025-02-07 公开发布，时长约 36 分 22 秒。官方频道说明记时长 36:22、上传日 2025-02-07 |
+| 核查依据 | 目录条目已有的官方说明。YouTube 官方频道：Nobel Prize 官方频道上传，标题为 Prize lecture: Daron Acemoglu, prize in economic sciences 2024，时长 36:22，上传日 2025-02-07，本站不托管音视频。NobelPrize.org 演讲页：官方演讲页，嵌入同一 YouTube 视频；演讲题 Institutions, Technology and Prosperity。官方 PDF：Nobel Prize 发布的演讲 PDF（幻灯提纲性质），可用于核对专名与结构。权利说明：原演讲由达龙·阿西莫格鲁于 2024-12-08 在斯德哥尔摩大学大礼堂（Aula Magna）发表，诺贝尔奖官方 YouTube 频道于 2025-02-07 公开发布，时长约 36 分 22 秒 |
+| 权利人明示 | 本站未取得复制、改编或传播授权 |
+| 正文形态 | 初白de小岛通读演讲后写成的中文整理与评述，不是官方文稿，不是逐字稿，也未经讲者或发布方审阅。原话与完整语境以官方录像为准 |
+| 英文题 | `Institutions, Technology and Prosperity`。目录所记官方视频标题为 Prize lecture: Daron Acemoglu, prize in economic sciences 2024 |
+| 封面 | 本站版式，日读 / 夜读各一张；人物署名「达龙·阿西莫格鲁」；`NO. 009`。第玖期封面采用铅笔素描 |
+| 本站收录日 | 2026-12-16 |
+
 ---
 
 ## 二、行为边界：什么可以做，什么不可以
@@ -154,7 +169,7 @@
 
 ---
 
-## 三、已采用的外链清单（GET 200；抖音视频页 2026-11-07 核验，其余 2026-11-04 核验；2026-11-08 复核形态表述；2026-11-18 增补第肆期官方入口；2026-11-25 打开确认第伍期四条官方外链可达；2026-12-15 打开确认第陆期两条官方外链 HTTP 200；2026-12-16 按目录条目列入第柒期三条官方入口；2026-12-16 按目录条目列入第捌期三条官方入口）
+## 三、已采用的外链清单（GET 200；抖音视频页 2026-11-07 核验，其余 2026-11-04 核验；2026-11-08 复核形态表述；2026-11-18 增补第肆期官方入口；2026-11-25 打开确认第伍期四条官方外链可达；2026-12-15 打开确认第陆期两条官方外链 HTTP 200；2026-12-16 按目录条目列入第柒期三条官方入口；2026-12-16 按目录条目列入第捌期三条官方入口；2026-12-16 按目录条目列入第玖期三条官方入口）
 
 | # | 用途 | 页面 | 合规理由 |
 |---|---|---|---|
@@ -177,6 +192,9 @@
 | 17 | `primary` · 第捌期官方入口 | [YouTube · 诺贝尔奖官方频道](https://www.youtube.com/watch?v=YtPaZsasmNA) | Nobel Prize 官方频道上传，标题为 Nobel Prize lecture: Demis Hassabis, Nobel Prize in Chemistry 2024，时长 29:02，上传日 2025-01-17。本站不托管音视频。站内不嵌入（`ytId` 为 null） |
 | 18 | `official` · 第捌期演讲页 | [NobelPrize.org 演讲页](https://www.nobelprize.org/prizes/chemistry/2024/hassabis/lecture/) | 官方演讲页，嵌入同一 YouTube 视频；演讲题 Accelerating scientific discovery with AI。 |
 | 19 | `official` · 第捌期 PDF | [官方 PDF 文稿](https://www.nobelprize.org/uploads/2024/12/hassabis-lecture.pdf) | Nobel Prize 发布的演讲 PDF（幻灯提纲性质），可用于核对专名与结构。 |
+| 20 | `primary` · 第玖期官方入口 | [YouTube · 诺贝尔奖官方频道](https://www.youtube.com/watch?v=RmVL30sS2yU) | Nobel Prize 官方频道上传，标题为 Prize lecture: Daron Acemoglu, prize in economic sciences 2024，时长 36:22，上传日 2025-02-07。本站不托管音视频。站内不嵌入（`ytId` 为 null） |
+| 21 | `official` · 第玖期演讲页 | [NobelPrize.org 演讲页](https://www.nobelprize.org/prizes/economic-sciences/2024/acemoglu/lecture/) | 官方演讲页，嵌入同一 YouTube 视频；演讲题 Institutions, Technology and Prosperity。 |
+| 22 | `official` · 第玖期 PDF | [官方 PDF 文稿](https://www.nobelprize.org/uploads/2025/01/acemoglu-lecture.pdf) | Nobel Prize 发布的演讲 PDF（幻灯提纲性质），可用于核对专名与结构。 |
 
 ### 2026-11-07 入口修正
 
@@ -216,7 +234,7 @@
 1. **查明权利人**：记录 `rightsHolder`、官方发布渠道、上线日期与权利人公开的授权表述（`rightsNotice`）。依据不足就先不发。
 2. **只填官方外链**：`officialLinks` 每一项必须是 `https://` 且指向权利人自行发布的页面。第三方转载、搬运视频、文件直链一律不填；核不到就留空，页面会显示「暂无核实过的来源」。
 3. **不碰媒体文件**：仓库、Pages、Release、RSS 都不得出现音频/视频文件或文件直链。`.gitignore` 与 `assert_site()` 双重拦截。
-4. **封面**：沿用八期成套的「右侧主人物图 + 左侧标题 + 右上 `NO. 00X` 小编号」版式，整张暖纸底、四边柔和渐隐，日读 / 夜读各一张；素材使用与授权由站点所有者决定并负责，见 §五之二。第肆期主图沿用第贰期那张由站点所有者提供的 Lauren 常用卡通头像，不另绘 Roman 肖像。第陆期封面现为铅笔素描。第柒期封面也是铅笔素描。第捌期封面也是铅笔素描。
+4. **封面**：沿用九期成套的「右侧主人物图 + 左侧标题 + 右上 `NO. 00X` 小编号」版式，整张暖纸底、四边柔和渐隐，日读 / 夜读各一张；素材使用与授权由站点所有者决定并负责，见 §五之二。第肆期主图沿用第贰期那张由站点所有者提供的 Lauren 常用卡通头像，不另绘 Roman 肖像。第陆期封面现为铅笔素描。第柒期封面也是铅笔素描。第捌期封面也是铅笔素描。第玖期封面也是铅笔素描。
 5. **正文形态如实记录**：`kind` 只决定展示口径，逐篇审核仍以本文为准。`reading` 以中文整理与评述为限，明确写出「不是官方文稿、不是逐字稿」，不把转述补写成当事人原话。评论体以介绍、评述、结构梳理为主，直接引语限于必要范围并逐处标源；若某期采用**整理译文**形态（见 §五之一）或**岛主原创作品**形态（见 §五之三），须同步更新本文、README 与站内说明，写明形态差异、授权状态与归属。
 6. **报道只作佐证**：`reports` 用于核对人名、时间、数字，不作为原片替代入口。
 7. **跑构建与 CI**：`python3 tools/build.py` 后确认 `checks: ok`（含发布白名单、未登记期数外露与本地路径扫描）；PR 上 `ci.yml` 会在两种路径模式下复验，并运行 `tools/safety_test.py`。新增一类公开文件须先改 `tools/allowed_outputs.txt`。
@@ -342,3 +360,4 @@
 - 第陆期正文是口语评述，不是逐字稿，归作者时初白；被引用的访谈内容归 CNBC 与原权利人。
 - 第柒期正文是中文整理与评述，不是逐字稿，归作者时初白；被引用的讲座内容归牛津大学与原权利人。
 - 第捌期正文是中文整理与评述，不是逐字稿，归作者时初白；被引用的演讲内容归 Nobel Prize Outreach / Nobel Prize 与原权利人。
+- 第玖期正文是中文整理与评述，不是逐字稿，归作者时初白；被引用的演讲内容归 Nobel Prize Outreach / Nobel Prize 与原权利人。
