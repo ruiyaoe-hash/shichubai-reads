@@ -98,7 +98,22 @@
 | 权利人明示 | 未见授权转载、切片或改编的公开表述；本站未取得任何授权 |
 | 正文形态 | 时初白通读访谈后写成的口语评述，不是官方文稿，不是逐字稿，也未经讲者或发布方审阅。直接引语标了时间戳，便于对照原片 |
 | 英文题 | `Charlie Munger's Final Interview`，与官方视频标题一致 |
-| 封面 | 本站版式，日读 / 夜读各一张；人物署名「Becky Quick · 查理·芒格」；`NO. 006`。第陆期封面采用彩色点绘风格 |
+| 封面 | 本站版式，日读 / 夜读各一张；人物署名「Becky Quick · 查理·芒格」；`NO. 006`。第陆期封面现为铅笔素描 |
+| 本站收录日 | 2026-12-16 |
+
+### 第 007 期核查（2026-12-16）
+
+| 项目 | 核查结果 |
+|---|---|
+| 内容 | 牛津大学 Romanes Lecture，讲者杰弗里·辛顿。中文题「数字智能一旦想夺权，我们大概拦不住」 |
+| 发布方 / 权利人 | University of Oxford（牛津大学），以及讲者杰弗里·辛顿 |
+| 官方发布渠道 | YouTube · 牛津大学官方频道（primary）<https://www.youtube.com/watch?v=N1TEjTeQeg0>；牛津大学新闻稿 <https://www.ox.ac.uk/news/2024-02-20-romanes-lecture-godfather-ai-speaks-about-risks-artificial-intelligence>；Romanes Lecture 介绍 <https://www.ox.ac.uk/news-and-events/The-University-Year/romanes-lecture> |
+| 上线时间 / 时长 | 原讲座由牛津大学于 2024-02-19 在谢尔登剧院举行，官方 YouTube 频道于 2024-02-29 公开发布，时长约 36 分 54 秒。官方频道说明记时长 36:54、上传日 2024-02-29 |
+| 核查依据 | 目录条目已有的官方说明。YouTube 官方频道：University of Oxford 官方频道上传，标题为 Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture，时长 36:54，上传日 2024-02-29，本站不托管音视频。牛津大学新闻稿：2024-02-20 牛津大学新闻：Romanes Lecture: ‘Godfather of AI’ speaks about the risks of artificial intelligence。Romanes Lecture 介绍页：牛津大学 Romanes Lecture 年度公开讲座介绍页。权利说明：原讲座由牛津大学于 2024-02-19 在谢尔登剧院举行，官方 YouTube 频道于 2024-02-29 公开发布，时长约 36 分 54 秒 |
+| 权利人明示 | 本站未取得复制、改编或传播授权 |
+| 正文形态 | 初白de小岛通读讲座后写成的中文整理与评述，不是官方文稿，不是逐字稿，也未经讲者或发布方审阅。原话与完整语境以官方录像为准 |
+| 英文题 | `Will digital intelligence replace biological intelligence?`。目录所记官方视频标题为 Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture |
+| 封面 | 本站版式，日读 / 夜读各一张；人物署名「杰弗里·辛顿」；`NO. 007`。第柒期封面采用铅笔素描 |
 | 本站收录日 | 2026-12-16 |
 
 ---
@@ -124,7 +139,7 @@
 
 ---
 
-## 三、已采用的外链清单（GET 200；抖音视频页 2026-11-07 核验，其余 2026-11-04 核验；2026-11-08 复核形态表述；2026-11-18 增补第肆期官方入口；2026-11-25 打开确认第伍期四条官方外链可达；2026-12-15 打开确认第陆期两条官方外链 HTTP 200）
+## 三、已采用的外链清单（GET 200；抖音视频页 2026-11-07 核验，其余 2026-11-04 核验；2026-11-08 复核形态表述；2026-11-18 增补第肆期官方入口；2026-11-25 打开确认第伍期四条官方外链可达；2026-12-15 打开确认第陆期两条官方外链 HTTP 200；2026-12-16 按目录条目列入第柒期三条官方入口）
 
 | # | 用途 | 页面 | 合规理由 |
 |---|---|---|---|
@@ -141,6 +156,9 @@
 | 11 | `reports` · 第伍期媒体报道 | [游民星空](https://www.gamersky.com/news/202611/2246356.shtml) | 第三方公开报道，只用于核对录制地点、时间与时长，不作为原片入口。正文里的 Teahose 链接是第三方摘要站，不列入本表 |
 | 12 | `primary` · 第陆期官方入口 | [CNBC · 官方视频页](https://www.cnbc.com/video/2023/12/13/watch-legendary-investor-charlie-mungers-final-interview-with-cnbc.html) | CNBC 自行发布的官方视频页，标题为 Watch legendary Investor Charlie Munger's final interview with CNBC，页面时长 01:42:24。完整内容由 CNBC 承载，本站不托管、不嵌入 |
 | 13 | `official` · 第陆期 YouTube 版 | [YouTube · CNBC 官方频道](https://www.youtube.com/watch?v=H5Oom5Rjp_Y) | CNBC 官方频道（@CNBC）上传的同一访谈，时长约 1:42:25。站内不嵌入（`ytId` 为 null） |
+| 14 | `primary` · 第柒期官方入口 | [YouTube · 牛津大学官方频道](https://www.youtube.com/watch?v=N1TEjTeQeg0) | University of Oxford 官方频道上传，标题为 Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture，时长 36:54，上传日 2024-02-29。本站不托管音视频。站内不嵌入（`ytId` 为 null） |
+| 15 | `official` · 第柒期新闻稿 | [牛津大学新闻稿](https://www.ox.ac.uk/news/2024-02-20-romanes-lecture-godfather-ai-speaks-about-risks-artificial-intelligence) | 2024-02-20 牛津大学新闻：Romanes Lecture: ‘Godfather of AI’ speaks about the risks of artificial intelligence。 |
+| 16 | `official` · 第柒期讲座介绍 | [Romanes Lecture 介绍](https://www.ox.ac.uk/news-and-events/The-University-Year/romanes-lecture) | 牛津大学 Romanes Lecture 年度公开讲座介绍页。 |
 
 ### 2026-11-07 入口修正
 
@@ -180,7 +198,7 @@
 1. **查明权利人**：记录 `rightsHolder`、官方发布渠道、上线日期与权利人公开的授权表述（`rightsNotice`）。依据不足就先不发。
 2. **只填官方外链**：`officialLinks` 每一项必须是 `https://` 且指向权利人自行发布的页面。第三方转载、搬运视频、文件直链一律不填；核不到就留空，页面会显示「暂无核实过的来源」。
 3. **不碰媒体文件**：仓库、Pages、Release、RSS 都不得出现音频/视频文件或文件直链。`.gitignore` 与 `assert_site()` 双重拦截。
-4. **封面**：沿用六期成套的「右侧主人物图 + 左侧标题 + 右上 `NO. 00X` 小编号」版式，整张暖纸底、四边柔和渐隐，日读 / 夜读各一张；素材使用与授权由站点所有者决定并负责，见 §五之二。第肆期主图沿用第贰期那张由站点所有者提供的 Lauren 常用卡通头像，不另绘 Roman 肖像。第陆期封面采用彩色点绘风格。
+4. **封面**：沿用七期成套的「右侧主人物图 + 左侧标题 + 右上 `NO. 00X` 小编号」版式，整张暖纸底、四边柔和渐隐，日读 / 夜读各一张；素材使用与授权由站点所有者决定并负责，见 §五之二。第肆期主图沿用第贰期那张由站点所有者提供的 Lauren 常用卡通头像，不另绘 Roman 肖像。第陆期封面现为铅笔素描。第柒期封面也是铅笔素描。
 5. **正文形态如实记录**：`kind` 只决定展示口径，逐篇审核仍以本文为准。`reading` 以中文整理与评述为限，明确写出「不是官方文稿、不是逐字稿」，不把转述补写成当事人原话。评论体以介绍、评述、结构梳理为主，直接引语限于必要范围并逐处标源；若某期采用**整理译文**形态（见 §五之一）或**岛主原创作品**形态（见 §五之三），须同步更新本文、README 与站内说明，写明形态差异、授权状态与归属。
 6. **报道只作佐证**：`reports` 用于核对人名、时间、数字，不作为原片替代入口。
 7. **跑构建与 CI**：`python3 tools/build.py` 后确认 `checks: ok`（含发布白名单、未登记期数外露与本地路径扫描）；PR 上 `ci.yml` 会在两种路径模式下复验，并运行 `tools/safety_test.py`。新增一类公开文件须先改 `tools/allowed_outputs.txt`。
@@ -304,3 +322,4 @@
 - 第肆期的中文整理译文基于 Y Combinator 公开发布的节目，写稿时对照的是较短的第三方转载版；上游内容的权利归原权利人所有。本节不主张对该上游内容的任何权利，整理行为本身也不产生授权。该转载帖不作为官方外链。
 - 第伍期正文的评述与短篇归作者时初白；被引用的访谈内容归原权利人。
 - 第陆期正文是口语评述，不是逐字稿，归作者时初白；被引用的访谈内容归 CNBC 与原权利人。
+- 第柒期正文是中文整理与评述，不是逐字稿，归作者时初白；被引用的讲座内容归牛津大学与原权利人。

@@ -1,5 +1,41 @@
 [
   {
+    "num": 7,
+    "title": "Will digital intelligence replace biological intelligence?",
+    "enTitle": "Will digital intelligence replace biological intelligence?",
+    "figure": "杰弗里·辛顿",
+    "date": "2026-12-16",
+    "updated": "2026-12-16",
+    "slug": "007-geoffrey-hinton",
+    "sourceLabel": "牛津大学 · Romanes Lecture",
+    "sourceUrl": "https://www.youtube.com/watch?v=N1TEjTeQeg0",
+    "rightsHolder": "University of Oxford（牛津大学），以及讲者杰弗里·辛顿",
+    "rightsNotice": "原讲座由牛津大学于 2024-02-19 在谢尔登剧院举行，官方 YouTube 频道于 2024-02-29 公开发布，时长约 36 分 54 秒。本站未取得复制、改编或传播授权，只提供指向官方页面的普通外链，不保存、不转存、不嵌入音视频文件。本文为初白de小岛通读讲座后写成的中文整理与评述，不是官方文稿、不是逐字稿，也未经讲者或发布方审阅；原话与完整语境以官方录像为准。",
+    "officialLinks": [
+      {
+        "label": "YouTube · 牛津大学官方频道",
+        "url": "https://www.youtube.com/watch?v=N1TEjTeQeg0",
+        "kind": "primary",
+        "note": "University of Oxford 官方频道上传，标题为 Prof. Geoffrey Hinton - \"Will digital intelligence replace biological intelligence?\" Romanes Lecture，时长 36:54，上传日 2024-02-29。本站不托管音视频。"
+      },
+      {
+        "label": "牛津大学新闻稿",
+        "url": "https://www.ox.ac.uk/news/2024-02-20-romanes-lecture-godfather-ai-speaks-about-risks-artificial-intelligence",
+        "kind": "official",
+        "note": "2024-02-20 牛津大学新闻：Romanes Lecture: ‘Godfather of AI’ speaks about the risks of artificial intelligence。"
+      },
+      {
+        "label": "Romanes Lecture 介绍",
+        "url": "https://www.ox.ac.uk/news-and-events/The-University-Year/romanes-lecture",
+        "kind": "official",
+        "note": "牛津大学 Romanes Lecture 年度公开讲座介绍页。"
+      }
+    ],
+    "ytId": null,
+    "cover": "/covers/007-geoffrey-hinton.svg",
+    "reports": []
+  },
+  {
     "num": 6,
     "title": "Charlie Munger's Final Interview",
     "enTitle": "Charlie Munger's Final Interview",
