@@ -912,7 +912,7 @@ def build_disclaimer():
       <p>第陆期是{IP_NAME}通读访谈后写成的<strong>口语评述</strong>，不是官方文稿，也不是逐字稿，未经讲者或发布方审阅。正文里的直接引语标了时间戳，便于对照原片；原话与完整语境以 CNBC 官方访谈为准。英文题 Charlie Munger's Final Interview 与官方视频标题一致。本站<strong>未取得</strong>复制、改编或传播授权。</p>
 
       <h2>四、封面、姓名与商标</h2>
-      <p>封面为本站自制排版：左侧固定标题网格，右侧为该期主人物图，右上角只留 <code>NO. 001</code> 到 <code>NO. 010</code> 小编号，十期共用同一套版式。每期左侧自上而下固定为「中文精读」栏目标签、中文题名、一行英文题名小字、该期人物署名，下方是本站页脚与日期；署名用人物姓名或账号名，不用平台名或机构名。英文题名优先取原作自带的英文题；原作没有英文题时（第叁期）采用忠实译写，<strong>不是该视频的官方英文题名</strong>，也不表示与发布方有翻译或授权关系。主人物图取自该期公开视频帧、站点所有者提供的卡通头像或人物特写帧，经铅笔素描化或色调处理后嵌入整张暖纸底图。第肆期主图沿用第贰期那张由站点所有者提供的 Lauren 常用卡通头像，不另绘 Roman 肖像。第伍期主图取自官方视频版的一帧公开画面，经铅笔素描化处理。第陆期封面现为铅笔素描。第柒期封面也是铅笔素描。第捌期封面也是铅笔素描。第玖期封面也是铅笔素描。第拾期封面也是铅笔素描。社交平台的分享图由同一张封面渲染成位图，版式与内容不变。文中出现的姓名、账号名、节目与计划名称仅用于指明整理对象与出处，属描述性使用，不构成商业背书，也不主张任何权利。相关商标、肖像、录音录像制品与节目包装的权利归各自权利人所有。</p>
+      <p>封面为本站自制排版：左侧固定标题网格，右侧为该期主人物图，右上角只留 <code>NO. 001</code> 到 <code>NO. 011</code> 小编号，十一期共用同一套版式。每期左侧自上而下固定为「中文精读」栏目标签、中文题名、一行英文题名小字、该期人物署名，下方是本站页脚与日期；署名用人物姓名或账号名，不用平台名或机构名。英文题名优先取原作自带的英文题；原作没有英文题时（第叁期）采用忠实译写，<strong>不是该视频的官方英文题名</strong>，也不表示与发布方有翻译或授权关系。主人物图取自该期公开视频帧、站点所有者提供的卡通头像或人物特写帧，经铅笔素描化或色调处理后嵌入整张暖纸底图。第肆期主图沿用第贰期那张由站点所有者提供的 Lauren 常用卡通头像，不另绘 Roman 肖像。第伍期主图取自官方视频版的一帧公开画面，经铅笔素描化处理。第陆期封面现为铅笔素描。第柒期封面也是铅笔素描。第捌期封面也是铅笔素描。第玖期封面也是铅笔素描。第拾期封面也是铅笔素描。第拾壹期封面也是铅笔素描。社交平台的分享图由同一张封面渲染成位图，版式与内容不变。文中出现的姓名、账号名、节目与计划名称仅用于指明整理对象与出处，属描述性使用，不构成商业背书，也不主张任何权利。相关商标、肖像、录音录像制品与节目包装的权利归各自权利人所有。</p>
 
       <h2>五、代码与正文的许可</h2>
       <p>页面壳层代码来自 <a href="https://github.com/joeseesun/lexfridman-cn" target="_blank" rel="noopener noreferrer">joeseesun/lexfridman-cn</a>，以 MIT 许可使用，许可只覆盖代码；LICENSE 中的版权声明按 MIT 要求原样保留。本站中文正文不适用该 MIT 许可，除依法属于合理使用的情形外保留所有权利。其中「原创作品」由岛主（{IP_NAME}）独立创作，权利完整归本站所有者；「中文精读」的整理与评述部分归本站，被引用的上游内容仍归各自权利人。转载或引用请署名「{SITE_NAME}」并链接到对应页面，且不得删改本说明。</p>
@@ -1203,6 +1203,28 @@ def check_feed():
             raise SystemExit('share image must be a raster image, not SVG: ' + q.relative_to(SITE).as_posix())
 
 
+def hosted_media_violation(text):
+    """托管媒体一律拦截。
+
+    权利人自己的 https 下载地址，以及与该地址文件名相同的链接文字，不算本站托管。
+    仓库里的音频文件、`<audio>`、RSS enclosure、Release 附件，以及地址以外的 `.mp3`，仍然失败。
+    """
+    for token in ('releases/download/audio-', '<audio', '<enclosure', 'audio-001'):
+        if token in text:
+            return token
+    allowed = set()
+    for url in re.findall(r'https://[^\s"\'<>]+', text):
+        name = url.split('?', 1)[0].split('#', 1)[0].rstrip('/').rsplit('/', 1)[-1]
+        if name:
+            allowed.add(name)
+    bare = re.sub(r'https://[^\s"\'<>]+', '', text)
+    for name in sorted(allowed, key=len, reverse=True):
+        bare = bare.replace(name, '')
+    if '.mp3' in bare:
+        return '.mp3'
+    return None
+
+
 def assert_site():
     """只校验结构不变量。
 
@@ -1234,9 +1256,9 @@ def assert_site():
         # 只查站内属性路径。仓库外链 URL 和代码注释里出现这个字符串是正常的。
         raise SystemExit('custom-domain build still contains the project-page prefix')
 
-    for token in ('releases/download/audio-', '<audio', '<enclosure', '.mp3', 'audio-001'):
-        if token in blob:
-            raise SystemExit('site must not host or link interview media files: ' + token)
+    hit = hosted_media_violation(blob)
+    if hit:
+        raise SystemExit('site must not host or link interview media files: ' + hit)
     if [q for q in SITE.rglob('*.mp3') if q.is_file()]:
         raise SystemExit('mp3 must not live in the site tree')
 
