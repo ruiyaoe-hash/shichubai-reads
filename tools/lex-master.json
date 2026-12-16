@@ -1,5 +1,65 @@
 [
   {
+    "num": 10,
+    "title": "Innovation-Driven Growth",
+    "enTitle": "Innovation-Driven Growth",
+    "figure": "乔尔·莫基尔、菲利普·阿吉翁、彼得·豪伊特",
+    "date": "2026-12-16",
+    "updated": "2026-12-16",
+    "slug": "010-mokyr-aghion-howitt",
+    "sourceLabel": "诺贝尔奖 · Nobel Prize lectures",
+    "sourceUrl": "https://www.youtube.com/watch?v=jQCkCcuSJ_U",
+    "rightsHolder": "Nobel Prize Outreach / Nobel Prize，以及讲者乔尔·莫基尔、菲利普·阿吉翁、彼得·豪伊特",
+    "rightsNotice": "原演讲由乔尔·莫基尔、菲利普·阿吉翁、彼得·豪伊特于 2025-12-08 在斯德哥尔摩大学大礼堂（Aula Magna）依次发表，诺贝尔奖官方 YouTube 频道于同日以合辑形式公开发布，时长约 1 小时 46 分 17 秒；三人分讲剪辑后陆续上线。本站未取得复制、改编或传播授权，只提供指向官方页面的普通外链，不保存、不转存、不嵌入音视频文件。本文为初白de小岛通读演讲后写成的中文整理与评述，不是官方文稿、不是逐字稿，也未经讲者或发布方审阅；原话与完整语境以官方录像为准。封面人物取彼得·豪伊特分讲 03:48 正面近景（合辑收场三人同框过远，莫基尔近景多低头、脸部发糊），封面署名写清三位讲者。",
+    "officialLinks": [
+      {
+        "label": "YouTube · 合辑（主挂载）",
+        "url": "https://www.youtube.com/watch?v=jQCkCcuSJ_U",
+        "kind": "primary",
+        "note": "Nobel Prize 官方频道，标题 2025 prize lectures in economic sciences | Joel Mokyr, Philippe Aghion and Peter Howitt，时长 1:46:17，上传日 2025-12-08。本站不托管音视频。"
+      },
+      {
+        "label": "YouTube · Joel Mokyr 分讲",
+        "url": "https://www.youtube.com/watch?v=tGFJUV7nQIE",
+        "kind": "official",
+        "note": "31:52，上传 2026-02-22。演讲题 The Past and Future of Innovation: Can Progress be sustained?"
+      },
+      {
+        "label": "YouTube · Philippe Aghion 分讲",
+        "url": "https://www.youtube.com/watch?v=-7SpvRrGOwY",
+        "kind": "official",
+        "note": "40:48，上传 2026-06-28。演讲题 The Economics of Creative Destruction。"
+      },
+      {
+        "label": "YouTube · Peter Howitt 分讲",
+        "url": "https://www.youtube.com/watch?v=9o9Zr4UQids",
+        "kind": "official",
+        "note": "32:45，上传 2026-07-19。演讲题 Creative Destruction and Economic Growth。"
+      },
+      {
+        "label": "NobelPrize.org · Mokyr 演讲页",
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/lecture/",
+        "kind": "official",
+        "note": "官方演讲页；幻灯 PDF https://www.nobelprize.org/uploads/2026/04/mokyr-lecture-slides.pdf"
+      },
+      {
+        "label": "NobelPrize.org · Aghion 演讲页",
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/aghion/lecture/",
+        "kind": "official",
+        "note": "官方演讲页；幻灯 PDF https://www.nobelprize.org/uploads/2025/12/lecture-aghion.pdf"
+      },
+      {
+        "label": "NobelPrize.org · Howitt 演讲页",
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/howitt/lecture/",
+        "kind": "official",
+        "note": "官方演讲页；截至 2026-12-16 未见可核验 lecture PDF。"
+      }
+    ],
+    "ytId": null,
+    "cover": "/covers/010-mokyr-aghion-howitt.svg",
+    "reports": []
+  },
+  {
     "num": 9,
     "title": "Institutions, Technology and Prosperity",
     "enTitle": "Institutions, Technology and Prosperity",
