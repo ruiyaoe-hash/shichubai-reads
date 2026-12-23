@@ -1006,12 +1006,22 @@ def rfc822(d):
     return email.utils.format_datetime(dt)
 
 
+def atom_datetime(d):
+    """Atom 的时间写成 2026-11-24T00:00:00Z，和页面上的日期同一天、按 UTC 零点。"""
+    try:
+        dt = datetime.datetime.fromisoformat(d).replace(tzinfo=datetime.timezone.utc)
+    except (ValueError, TypeError):
+        return None
+    return dt.strftime('%Y-%m-%dT%H:%M:%SZ')
+
+
 def cdata(text):
     return (text or '').replace(']]>', ']]]]><![CDATA[>')
 
 
 def build_feed(eps):
     items = []
+    updated_by_slug = {e['slug']: e.get('updated') for e in master}
     ordered = sorted((e for e in eps if e.get('n') is not None), key=lambda e: -e['n'])
     for x in ordered[:20]:
         slug, num = x['s'], x['n']
@@ -1036,14 +1046,25 @@ def build_feed(eps):
                     f'本站不托管音视频。</p>')
         pub = rfc822(x['d'])
         pub_tag = f'<pubDate>{pub}</pubDate>' if pub else ''
+        # 修改日晚于发布日时，在 RSS 条目里补 atom:updated。
+        # 不改成 Atom 订阅源；没改过的期次保持原样。
+        upd = updated_by_slug.get(slug)
+        upd_tag = ''
+        if upd and x.get('d') and str(upd) > str(x['d']):
+            stamp = atom_datetime(upd)
+            if stamp:
+                upd_tag = f'<atom:updated>{stamp}</atom:updated>'
         content = f'<content:encoded><![CDATA[{cdata(body)}]]></content:encoded>' if body else ''
         items.append(
             f'<item><title>{H.escape(title)}</title><link>{H.escape(url)}</link>'
-            f'<guid isPermaLink="true">{H.escape(url)}</guid>{pub_tag}'
+            f'<guid isPermaLink="true">{H.escape(url)}</guid>{pub_tag}{upd_tag}'
             f'<description><![CDATA[{cdata(desc)}]]></description>{content}</item>')
     # 用最新一期的发布时间，而不是构建时刻：内容没变时 RSS 字节级不变，
     # 聚合器也不会把每次部署误判成内容更新。
-    latest_date = max((x['d'] for x in eps if x.get('d')), default=TODAY)
+    # 若某期的修改日晚于所有发布日，频道的 lastBuildDate 也跟到那一天。
+    dates = [x['d'] for x in eps if x.get('d')]
+    dates += [e.get('updated') for e in master if e.get('updated')]
+    latest_date = max(dates, default=TODAY)
     last_build = rfc822(latest_date) or email.utils.format_datetime(
         datetime.datetime.fromisoformat(TODAY).replace(tzinfo=datetime.timezone.utc))
     xml = (
